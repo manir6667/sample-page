@@ -1,0 +1,15 @@
+.box {
+    background-color: rgb(3, 22, 129);
+    justify-content: space-evenly;
+    display: flex;
+    color: white;
+}
+
+.head{
+    display: flex;
+}
+
+li{
+    list-style: none;
+    padding: 25px;
+}
