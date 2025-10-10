@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center><h1>ROCK PAPER SCISSORS</h1></center>
+    <h3>Choose your choice</h3>
+    <div class="choices">
+        <button onclick="play('ROCK')">ROCK</button>
+        <button onclick="play('PAPER')">PAPER</button>
+        <button onclick="play('SCISSORS')">SCISSORS</button>
+    </div>
+    <div class="result">Result</div>
+    <script>
+        function play(player){
+            const choices = ['ROCK', 'PAPER', 'SCISSORS'];
+            const computer = choices[Math.floor(Math.random() * 3)];
+            let result = '';
+            if(player === computer){
+                result = 'It\'s a tie!';
+            } else if(
+                (player === 'ROCK' && computer === 'SCISSORS') ||
+                (player === 'PAPER' && computer === 'ROCK') ||
+                (player === 'SCISSORS' && computer === 'PAPER')
+            ){
+                result = 'You win!';
+            } else {
+                result = 'You lose!';
+            }
+            document.querySelector('.result').innerHTML = `You chose ${player}. Computer chose ${computer}. ${result}`;
+        }
+    </script>
+    </div>
+</body>
+</html>
