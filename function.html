@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Functions Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        h1 {
+            color: #333;
+            border-bottom: 3px solid #007bff;
+            padding-bottom: 10px;
+        }
+        .output {
+            background-color: #fff;
+            border: 2px solid #007bff;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            font-family: 'Courier New', monospace;
+        }
+        .output h3 {
+            color: #007bff;
+            margin-top: 0;
+        }
+        .result {
+            background-color: #e9f5ff;
+            padding: 10px;
+            margin: 10px 0;
+            border-left: 4px solid #007bff;
+        }
+        .number {
+            color: #d63384;
+            font-weight: bold;
+        }
+        .true {
+            color: #198754;
+            font-weight: bold;
+        }
+        .false {
+            color: #dc3545;
+            font-weight: bold;
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        a:hover {
+            background-color: #0056b3;
+        }
+        .code-section {
+            background-color: #282c34;
+            color: #abb2bf;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            overflow-x: auto;
+        }
+        .code-section h3 {
+            color: #61dafb;
+            margin-top: 0;
+        }
+        pre {
+            margin: 0;
+            font-family: 'Courier New', monospace;
+            line-height: 1.5;
+        }
+        .keyword {
+            color: #c678dd;
+        }
+        .function-name {
+            color: #61dafb;
+        }
+        .string {
+            color: #98c379;
+        }
+        .comment {
+            color: #5c6370;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <h1>JavaScript Functions Demo</h1>
+    
+    <div class="code-section">
+        <h3>📝 JavaScript Code:</h3>
+        <pre><code><span class="comment">// Array sum example</span>
+<span class="comment">//let array1=[1,2,3,4,5,6];</span>
+<span class="comment">//let sum = array1.reduce((accumulator, current) => accumulator + current, 0);</span>
+<span class="comment">//console.log("Sum:", sum);</span>
+
+
+<span class="comment">//sum of even triple numbers</span>
+
+<span class="comment">//let arr = [1, 2, 3, 4, 5, 6];</span>
+<span class="comment">//let tripledArr=arr.map(num=>num*3)</span>
+<span class="comment">//let evenTripledArr=tripledArr.filter(num=>num%2===0)</span>
+<span class="comment">//let finalSum=evenTripledArr.reduce((accumulator,current)=>accumulator+current,0)</span>
+<span class="comment">//console.log("Sum of even tripled numbers:",finalSum)</span>
+
+
+<span class="comment">// Array destructuring</span>
+<span class="comment">// let b=[1,2,3,4,5]</span>
+<span class="comment">// const [one,two]=b</span>
+<span class="comment">// console.log(two)</span>
+
+<span class="comment">// let b = [1, 2, 3, 4, 5];</span>
+<span class="comment">// const [one, ...two] = b;</span>
+<span class="comment">// console.log(two);</span>
+
+<span class="comment">//spread operator</span>
+
+<span class="comment">// let b=[1,2,3,4,5]</span>
+<span class="comment">// const [one,...two]=b;</span>
+<span class="comment">// console.log(two);</span>
+<span class="comment">// let num=[0,...b,6,7]</span>
+<span class="comment">// console.log(num);</span>
+
+<span class="comment">// Object spread</span>
+<span class="comment">// let obj = {x: 1, y: 2};</span>
+<span class="comment">// let obj2 ={z:3,w: 4};</span>
+<span class="comment">// let spread= {...obj,...obj2};</span>
+<span class="comment">// console.log(spread);</span>
+
+<span class="comment">// Promises</span>
+<span class="comment">// const promise=new Promise((resolve,reject)=>{</span>
+<span class="comment">//     setTimeout(()=>{</span>
+<span class="comment">//         const success=true;</span>
+<span class="comment">//         if (success){resolve("Operation was successful");}</span>
+<span class="comment">//         else{</span>
+<span class="comment">//             reject("Operation failed");</span>
+<span class="comment">//         }</span>
+<span class="comment">//     }, 1000);</span>
+<span class="comment">// });</span>
+
+<span class="comment">// Fetch API</span>
+<span class="comment">// fetch('https://jsonplaceholder.typicode.com/users')</span>
+<span class="comment">// .then(response => response.json())</span>
+<span class="comment">// .then(data => console.log(data))</span>
+<span class="comment">// .catch(error => console.error('Error:', error));</span>
+
+<span class="comment">// String literals</span>
+<span class="comment">// let name='name'</span>
+<span class="comment">// let age=24</span>
+<span class="comment">// console.log(`My name is ${name} and I am ${age} years old.`);</span>
+
+<span class="comment">// Higher order functions</span>
+<span class="comment">// const mul=(a,b)=>{</span>
+<span class="comment">//     return a*b;</span>
+<span class="comment">// }</span>
+<span class="comment">// const square=(n)=>{</span>
+<span class="comment">//     return mul(n,n);</span>
+<span class="comment">// }</span>
+<span class="comment">// const print=(n)=>{</span>
+<span class="comment">//     let s=square(n);</span>
+<span class="comment">//     console.log(s);</span>
+<span class="comment">// }</span>
+<span class="comment">// print(4);</span>
+
+
+<span class="comment">// Event Loop Demo</span>
+console.<span class="function-name">log</span>(<span class="string">'first'</span>);
+Promise.<span class="function-name">resolve</span>().<span class="function-name">then</span>(() => console.<span class="function-name">log</span>(<span class="string">'From promises'</span>));
+<span class="function-name">setTimeout</span>(() => {
+    console.<span class="function-name">log</span>(<span class="string">'Inside Timeout'</span>);
+}, <span class="string">2000</span>);
+console.<span class="function-name">log</span>(<span class="string">'last'</span>);</code></pre>
+    </div>
+    
+    <div class="output">
+        <h3>🔄 Event Loop Execution Results:</h3>
+        <div class="result">
+            <div>1. <span class="number">first</span></div>
+            <div>2. <span class="number">last</span></div>
+            <div>3. <span class="true">From promises</span> (Microtask)</div>
+            <div>4. <span class="false">Inside Timeout</span> (after 2 seconds - Macrotask)</div>
+        </div>
+    </div>
+
+    <div class="output">
+        <h3>📚 Code Examples Included (commented out):</h3>
+        <div class="result">
+            <div>✅ Array reduce() for sum calculation</div>
+            <div>✅ Map, filter, and reduce for even tripled numbers</div>
+            <div>✅ Array destructuring</div>
+            <div>✅ Rest operator (...)</div>
+            <div>✅ Spread operator for arrays and objects</div>
+            <div>✅ Promises and async operations</div>
+            <div>✅ Fetch API for HTTP requests</div>
+            <div>✅ Template literals (string interpolation)</div>
+            <div>✅ Higher-order functions</div>
+            <div>✅ Event Loop demonstration</div>
+        </div>
+    </div>
+
+    <div class="output">
+        <h3>💡 Event Loop Explanation:</h3>
+    <div class="output">
+        <h3>💡 Event Loop Explanation:</h3>
+        <div class="result">
+            <p><strong>The Event Loop Demo shows:</strong></p>
+            <ul style="list-style-position: inside; padding-left: 20px;">
+                <li><span class="number">Synchronous code</span> runs first: 'first' and 'last'</li>
+                <li><span class="true">Microtasks (Promises)</span> run before macrotasks</li>
+                <li><span class="false">Macrotasks (setTimeout)</span> run last</li>
+            </ul>
+            <p><strong>Execution Order:</strong> Synchronous → Microtasks → Macrotasks</p>
+        </div>
+    </div>
+
+    <a href="index.html">← Back to Home</a>
+
+    <script>
+        // Execute the event loop demo
+        console.log('first');
+        Promise.resolve().then(() => console.log('From promises'));
+        setTimeout(() => {
+            console.log('Inside Timeout');
+        }, 2000);
+        console.log('last');
+    </script>
+</body>
+</html>
